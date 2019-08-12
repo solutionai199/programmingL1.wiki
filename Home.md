@@ -1,6 +1,6 @@
 Welcome to the programmingL1 wiki!
 
-Program = catch the falling fruit
+Program = avoiding objects
 
 How to play...
 
