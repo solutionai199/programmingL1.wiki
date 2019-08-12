@@ -1,0 +1,9 @@
+Welcome to the programmingL1 wiki!
+
+Program = catch the falling fruit
+
+How to play...
+
+How to win...
+
+How to lose...
