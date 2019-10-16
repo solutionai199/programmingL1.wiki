@@ -20,4 +20,10 @@ Objects - Objects the player has to avoid, will be randomly generated.
 
 Relevant Implications:
 
+Extra Code:
+//                if (object.objectXpos < 0) { //edge bounce
+                //                    object.xSpeed = object.xSpeed * -1;
+                //                    score++; //adds 1 score everytime the objects bounce
+                //                    console.log('score: ' + score);
+                //                }
 
