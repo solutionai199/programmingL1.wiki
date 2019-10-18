@@ -1,32 +1,39 @@
 # Variables
          //player variables
-         playerXpos 
-         playerYpos 
-         playerYSpeed 
-         playerXSpeed 
-         yGravity 
-         startingPos 
+         playerXpos = 0;
+         playerYpos = 0;
+         playerYSpeed = 7;
+         playerXSpeed = 0;
+         yGravity = 5;
+         startingPos = true;
 
          //key variables 
-         upArrowPressed 
-         spacebarPressed 
+         upArrowPressed = false;
+         spacebarPressed = false;
 
          //game variables
-         score
-         name 
-         difficulty
+         score = 0;
+         name = prompt
+         difficulty = prompt
          //horizon variables
-         horizonYpos
-         horizonXpos 
-         horizonWidth 
-         horizonLength 
+         horizonYpos = 350;
+         horizonXpos = 0;
+         horizonWidth = 10;
+         horizonLength = 1200;
 
          //object variables
-         objectCount 
-         objectMaxCount 
-         objectXpos 
-         objectYpos 
-         xSpeed 
-         objectSize 
-         runRandom 
-         objectArray 
+         objectCount = 0;
+         objectMaxCount = 2;
+         objectXpos = 1300;
+         objectYpos = 0;
+         xSpeed = 5;
+         objectSize = 0;
+         runRandom = true;
+         objectArray = [];
+
+# constants
+        PLAYER_SIZE = 50;
+        UP_KEY = 38;
+        SPACEBAR_KEY = 32;
+
+# functions 
