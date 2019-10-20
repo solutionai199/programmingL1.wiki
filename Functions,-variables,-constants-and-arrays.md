@@ -13,8 +13,8 @@
 
          //game variables
          score = 0;
-         name = prompt
-         difficulty = prompt
+         name = prompt("What is your name?")
+         difficulty = prompt("What difficulty do you want to play at?")
          //horizon variables
          horizonYpos = 350;
          horizonXpos = 0;
@@ -37,3 +37,19 @@
         SPACEBAR_KEY = 32;
 
 # functions 
+        window.onload
+        mainloop
+        startPos
+        drawScore
+        objectDraw
+        objectMove
+        objectRandom
+        horizonDraw
+        keyPressed(evt)
+        keyReleased(evt)
+        gravity
+        playerJump
+        colorRect(x, y, w, h, c)
+
+# arrays
+       objectArray = [];
