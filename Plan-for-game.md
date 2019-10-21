@@ -1,17 +1,17 @@
 Welcome to the programmingL1 wiki!
 ###  I am going to code the popular offline google chrome game, T-Rex jumper or Dino Jump.
 
-Program = T-Rex Game
-The idea is to avoid oncoming objects approaching along a horizontal line. It progressively gets harder as the game gets faster. Could add new features to make it more unique.  
+Program = T-Rex Game,
+the idea is to avoid oncoming objects approaching along a horizontal line by jumping over them. It progressively gets harder as the game gets faster. Meaning you have to be more precise with the timing of your jumps and have a good enough reaction time. 
 
 How to play:
-Avoid objects by jumping and see how long you can last.
+Avoid oncoming objects by jumping over them and see how long you can last.
 
 How to win:
-In the original game it's infinite, you can't win. However I could add levels or getting to a set point in the game to win. 
+In the original game it's infinite, you just go until you die. Beating your personal best is the aim of the game. However I could add levels or getting to a set point in the game to win etc. 
 
 How to lose:
-If you touch the objects you will die, no lives, you will just restart.
+If you touch the objects you will die, no lives, you will just have to restart.
 
 Main Functions:
 Player Move/Player Jump - movement for the player to be able to avoid the objects and play the game.
