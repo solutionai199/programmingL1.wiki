@@ -14,18 +14,11 @@ How to lose:
 If you touch the objects you will die, no lives, you will just have to restart.
 
 Main Functions:
-Player Move/Player Jump - movement for the player to be able to avoid the objects and play the game.
-Gravity - When player jumps, it makes sure they can't just basically fly, and have to go back to the ground to jump again.
+Player Jump - This function acts as the main movement for the player to be able to avoid the objects by enabling the player to jump when they press spacebar or up arrow.
+Gravity - The behavioral property for this function is used in most games. Gravity will act as a barrier or limitation to the player. When the player jumps, there should always be an opposing force like in real life, so they can't defy the laws of physics, basically making sure they cannot fly.
 Objects - Objects the player has to avoid, will be randomly generated.
 
 Relevant Implications:
-
-Code for object Return: (take out delete)
- if (object.objectXpos + object.objectSize <= 0) {
-                    object.objectXpos = canvas.width;//returns object to original xpos so it is in a loop
-                    objectCount -= 1;
-                }
-
 
 Extra Code:
 
