@@ -19,6 +19,9 @@ Gravity - The behavioral property for this function is used in most games. Gravi
 Objects - Objects the player has to avoid, will be randomly generated.
 
 Relevant Implications:
+Functionality = ensuring that the program functions consistently in all cases without bugs.   
+End User Consideration: 
+ 
 
 Extra Code:
 
