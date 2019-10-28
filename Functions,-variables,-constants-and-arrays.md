@@ -6,45 +6,62 @@
          playerXSpeed = 0;
          yGravity = 5;
          startingPos = true;
-
+         jumping = false;
+        
          //key variables 
          upArrowPressed = false;
          spacebarPressed = false;
 
          //game variables
-         score = 0;
-         name = prompt("What is your name?")
-         difficulty = prompt("What difficulty do you want to play at?")
+         score = 1;
+         name = prompt("What is your name?");
+         difficulty = prompt("What difficulty do you want to play at?");
+         gamePauseBackground = 0;
+         gameOverBackground = 0;
+         gameFinished = false;
+         pauseKeyPressed = false;
+         singlePress = true;
+         pauseChanger = 1;
+         oneTimer = true;
+         
          //horizon variables
-         horizonYpos = 350;
+         horizonYpos = canvas.height - 50;
          horizonXpos = 0;
          horizonWidth = 10;
-         horizonLength = 1200;
+         horizonLength = canvas.width;
 
          //object variables
          objectCount = 0;
          objectMaxCount = 2;
-         objectXpos = 1300;
-         objectYpos = 0;
-         xSpeed = 5;
+         objectXpos = canvas.width;
+         objectYpos = horizonYpos;
+         objectXspeed = 7;
+         objectYspeed = 0;
          objectSize = 0;
          runRandom = true;
-         objectArray = [];
-
+   
 # constants
         PLAYER_SIZE = 50;
         UP_KEY = 38;
         SPACEBAR_KEY = 32;
+        PAUSE_KEY = 80;
 
 # functions 
         window.onload
         mainloop
+        loadImgAssets
+        drawDino
         startPos
-        drawScore
+        gameSetup
+        difficultySpeed
         objectDraw
         objectMove
         objectRandom
-        horizonDraw
+        objectCollision
+        pauseGame
+        horizonDraw(x,y,w,h,c)
+        drawText(msg,x,y,f,c)
+        drawScore
         keyPressed(evt)
         keyReleased(evt)
         gravity
@@ -52,4 +69,5 @@
         colorRect(x, y, w, h, c)
 
 # arrays
-       objectArray = [];
+       objects = [];
+       imgs = {};
