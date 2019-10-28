@@ -8,11 +8,11 @@
          startingPos = true;
          jumping = false;
         
-       **//key variables **
+         //key variables 
          upArrowPressed = false;
          spacebarPressed = false;
 
-       **//game variables**
+         //game variables
          score 
          name = prompt("What is your name?");
          difficulty = prompt("What difficulty do you want to play at?");
@@ -24,13 +24,13 @@
          pauseChanger 
          oneTimer = true;
          
-       **//horizon variables**
+         //horizon variables
          horizonYpos 
          horizonXpos 
          horizonWidth 
          horizonLength 
 
-       **//object variables**
+         //object variables
          objectCount 
          objectMaxCount 
          objectXpos
