@@ -8,8 +8,7 @@ How to play:
 Avoid oncoming objects by jumping over them and see how long you can last.
 
 How to win:
-In the original game it's infinite, you just go until you die. Beating your personal best is the aim of the game. However I could add levels or getting to a set point in the game to win etc. 
-
+In the original game it's infinite, you just go until you die. Beating your personal best is the aim of the game.
 How to lose:
 If you touch the objects you will die, no lives, you will just have to restart.
 
@@ -20,5 +19,5 @@ Objects - Objects the player has to avoid, will be randomly generated.
 
 Relevant Implications:
 Functionality = ensuring that the program functions consistently in all cases without bugs.   
-End User Consideration: 
+
  
