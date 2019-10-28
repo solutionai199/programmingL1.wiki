@@ -97,4 +97,4 @@
 
 # arrays
        objects = [];
-       imgs = {};
+       imgs = [];
