@@ -1,5 +1,5 @@
 # Variables
-         **player variables: **
+       //player variables 
          playerXpos 
          playerYpos 
          playerYSpeed 
