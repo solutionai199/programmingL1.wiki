@@ -47,7 +47,7 @@
         PAUSE_KEY
 
 # functions 
-      **  window.onload **
+        window.onload 
         //defines major variables for the game
         mainloop 
         // runs 60 times per second
