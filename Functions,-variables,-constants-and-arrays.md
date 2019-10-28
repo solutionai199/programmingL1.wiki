@@ -1,5 +1,5 @@
 # Variables
-         //player variables
+       **//player variables**
          playerXpos 
          playerYpos 
          playerYSpeed 
@@ -8,11 +8,11 @@
          startingPos = true;
          jumping = false;
         
-         //key variables 
+       **//key variables **
          upArrowPressed = false;
          spacebarPressed = false;
 
-         //game variables
+       **//game variables**
          score 
          name = prompt("What is your name?");
          difficulty = prompt("What difficulty do you want to play at?");
@@ -24,13 +24,13 @@
          pauseChanger 
          oneTimer = true;
          
-         //horizon variables
+       **//horizon variables**
          horizonYpos 
          horizonXpos 
          horizonWidth 
          horizonLength 
 
-         //object variables
+       **//object variables**
          objectCount 
          objectMaxCount 
          objectXpos
@@ -47,9 +47,9 @@
         PAUSE_KEY
 
 # functions 
-        window.onload 
+      **window.onload **
         //defines major variables for the game
-        mainloop 
+       ** mainloop **
         // runs 60 times per second
         // if gameFinished == false then run all functions inside it
         // if pauseGame == false then run all functions inside it 
