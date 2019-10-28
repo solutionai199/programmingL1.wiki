@@ -4,6 +4,7 @@
 * **Usability:** Usability is the extent to which something is fit to be used, in a programming context, the program needs to be easy to use and run smoothly.
 ### Explaining relevant implications 
 * **Functionality:** This is to ensure the users can all consistently get the most out of the experience when using a game or program.  
+* **Usability:** I have made my program 'usable' through the absence of bugs and errors that would have an effect on the users experience. Therefore eliminating such problems allows for a more smoother game play.  
 ### Addressing 2 relevant implications 
 * **Functionality:** I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. 
 ### discussing how the information from planning, testing and trialling of components assisted in the development of a high-quality outcome. 
