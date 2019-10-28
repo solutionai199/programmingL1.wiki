@@ -1,7 +1,7 @@
 ## Relevant Implications
 ### Describe 2 relevant implications 
-* **Functionality:** ensuring that the program functions consistently in all cases without bugs.
-* **Usability:** Usability is the degree to which something is fit to be used, so in a programming context, to have a high usability, the program needs to be easy to use and run in a fast and usable way.
+* **Functionality:** Ensuring that the program functions consistently in all cases without bugs.
+* **Usability:** Usability is the extent to which something is fit to be used, in a programming context, the program needs to be easy to use and run in a fast and usable way.
 ### Explaining relevant implications 
 * **Functionality:** This is to ensure the users can all consistently get the most out of the experience when using a game or program.  
 ### Addressing 2 relevant implications 
