@@ -7,4 +7,4 @@
 * **Usability:** I have made my program 'usable' through the absence of bugs and errors that would have an effect on the users experience. Therefore eliminating such problems allows for a more smoother game play.  
 ### Addressing 2 relevant implications 
 * **Functionality:** I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. 
-* **User end considerations:** I have considered relevant features in my program that would help create for a more enjoyable and smoother experience to the users. These such features are things like a pause button, being able to choose a difficulty and instructions on how to play the game.
+* **User end considerations:** I have considered relevant features in my program that would help create for a more enjoyable and smoother experience to the users. These such features are things like a pause button, restart key instead of having to reload the page when you lose, being able to pick between difficulty's and instructions on how to play the game.
