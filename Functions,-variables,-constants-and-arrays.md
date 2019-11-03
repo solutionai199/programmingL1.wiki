@@ -58,7 +58,9 @@
         loadImgAssets 
         // loads all images for the game
         drawDino 
-        // draws the dino character 
+        // draws the image for the dino character 
+        drawCacti
+        // draws the image for the objects
         startPos
         // sets the players starting positions in game
         gameSetup
